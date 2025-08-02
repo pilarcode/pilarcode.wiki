@@ -6,8 +6,8 @@
     - 🔸[Agentic Visual Workflows](https://github.com/pilarcode/pilarcode/blob/main/docs/visual_workflows.md)
 
 - 🚀[AI Protocols](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_protocols.md)
-  -  🔸 [Mcp Servers, Mcp Inspector, Mcp Marketplaces, etc](https://github.com/pilarcode/pilarcode/blob/main/docs/mcp.md)
-  -  🔸 [A2A SDK Python](https://github.com/a2aproject/a2a-python)
+  -  🔸 [Mcp](https://github.com/pilarcode/pilarcode/blob/main/docs/mcp.md)
+  -  🔸 [A2A](https://github.com/a2aproject/a2a-python)
 
 - 🧪[Observability and Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
 
