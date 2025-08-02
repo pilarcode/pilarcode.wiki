@@ -7,5 +7,6 @@
 - 🤖 Agents Platforms
     - 🔸 [AgentSpace powered by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
 - 🧪[Observability and Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
-- 👨🏻‍💻[Vibe Coding](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_coding.md)
-- ✨[Terminal user interfaces (TUI)](https://github.com/pilarcode/pilarcode/blob/main/docs/tui_frameworks.md)
+- ✨[Vibe Coding](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_coding.md)
+    -  🔸[IDE](https://github.com/pilarcode/pilarcode/blob/main/docs/IDE.md)
+    -  🔸[TUI](https://github.com/pilarcode/pilarcode/blob/main/docs/tui_frameworks.md)
