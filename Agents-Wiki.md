@@ -8,5 +8,6 @@
     - 🔸 [AgentSpace powered by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
 - 🧪[Observability and Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
 - ✨[Vibe Coding](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_coding.md)
-    -  🔸[IDE](https://github.com/pilarcode/pilarcode/blob/main/docs/IDE.md)
-    -  🔸[TUI](https://github.com/pilarcode/pilarcode/blob/main/docs/tui_frameworks.md)
+    -  🔸[Integrated Development Environments (IDE)](https://github.com/pilarcode/pilarcode/blob/main/docs/IDE.md)
+    -  🔸[Terminal User Interface (TUI)](https://github.com/pilarcode/pilarcode/blob/main/docs/tui_frameworks.md)
+    -  🔸[Command line interfaces (CLI)](https://github.com/pilarcode/pilarcode/blob/main/docs/cli_agents.md)
