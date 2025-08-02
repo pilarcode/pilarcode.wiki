@@ -1,13 +1,20 @@
+## Agents
+- 🧠[Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
+
+- 🤖 [AI Platforms](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_platforms.md)
+    - 🔸[AgentSpace powered by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
+    - 🔸[Agentic Visual Workflows](https://github.com/pilarcode/pilarcode/blob/main/docs/visual_workflows.md)
 
 - 🚀[AI Protocols](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_protocols.md)
   -  🔸 [Mcp Servers, Mcp Inspector, Mcp Marketplaces, etc](https://github.com/pilarcode/pilarcode/blob/main/docs/mcp_servers.md)
   -  🔸 [A2A SDK Python](https://github.com/a2aproject/a2a-python)
-- 🧠[Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
-- 🔥 [Computer User Agents & Web Browser Agents](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_ui.md)
-- 🤖 Agents Platforms
-    - 🔸 [AgentSpace powered by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
+
 - 🧪[Observability and Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
-- ✨[Vibe Coding](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_coding.md)
+
+- ✨Vibe Coding
     -  🔸[Integrated Development Environments (IDE)](https://github.com/pilarcode/pilarcode/blob/main/docs/IDE.md)
     -  🔸[Terminal User Interface (TUI)](https://github.com/pilarcode/pilarcode/blob/main/docs/tui_frameworks.md)
     -  🔸[Command line interfaces (CLI)](https://github.com/pilarcode/pilarcode/blob/main/docs/cli_agents.md)
+    -  🔸[Coding Assistants](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_assistants.md)
+
+- 🔥 [Computer User Agents & Web Browser Agents](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_ui.md)
