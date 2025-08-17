@@ -10,3 +10,5 @@
 * [Dair Academy](https://dair-ai.thinkific.com/)
 * [The Open University](https://www.open.edu/openlearn/)
 * [Camunda Academy](https://academy.camunda.com/)
+* [OpenCV University](https://opencv.org/university/)
+* [Active Loop Academy](https://learn.activeloop.ai/collections)
