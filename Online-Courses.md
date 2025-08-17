@@ -1,0 +1,12 @@
+
+* [Weaviate Academy](https://weaviate.io/learn)
+* [LangChain Academy](https://academy.langchain.com/)
+* [Huggingface Academy](https://huggingface.co/learn)
+* [Antropic Academy](https://www.anthropic.com/learn)
+* [OpenAI Academy](https://academy.openai.com/)
+* [LLM Univerisity](https://cohere.com/llmu)
+* [Arize University](https://courses.arize.com/)
+* [TowardsAI Academy](https://academy.towardsai.net/)
+* [Dair Academy](https://dair-ai.thinkific.com/)
+* [The Open University](https://www.open.edu/openlearn/)
+* [Camunda Academy](https://academy.camunda.com/)
