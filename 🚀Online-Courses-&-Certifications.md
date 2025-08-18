@@ -1,4 +1,4 @@
-
+* [DeepLearning AI](https://www.deeplearning.ai/)
 * [Weaviate Academy](https://weaviate.io/learn)
 * [LangChain Academy](https://academy.langchain.com/)
 * [Huggingface Academy](https://huggingface.co/learn)
