@@ -13,3 +13,4 @@
 * [Camunda Academy](https://academy.camunda.com/)
 * [OpenCV University](https://opencv.org/university/)
 * [Active Loop Academy](https://learn.activeloop.ai/collections)
+* [Landing.ai Academy](https://landing.ai/category/academy)
