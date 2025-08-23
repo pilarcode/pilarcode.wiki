@@ -1,4 +1,5 @@
 * [DeepLearning AI](https://www.deeplearning.ai/)
+* [GitLab University](https://university.gitlab.com) Everything you need to know about DevSecOps.
 * [Weaviate Academy](https://weaviate.io/learn)
 * [LangChain Academy](https://academy.langchain.com/)
 * [Huggingface Academy](https://huggingface.co/learn)
