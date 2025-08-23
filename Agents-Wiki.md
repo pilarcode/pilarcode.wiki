@@ -2,7 +2,8 @@
 - 🧠[Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
 
 - 🤖 [AI Platforms](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_platforms.md)
-    - 🔸[AgentSpace powered by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
+    - 🔸[AgentSpace by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
+    - 🔸[AgentsCore by AWS](https://github.com/pilarcode/pilarcode/blob/main/docs/aws_bedrock_agentcore.md)
     - 🔸[Agentic Visual Workflows](https://github.com/pilarcode/pilarcode/blob/main/docs/visual_workflows.md)
 
 - 🚀[AI Protocols](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_protocols.md)
