@@ -12,3 +12,4 @@
 ### Visuals
 * https://www.freepik.com
 * https://www.rawpixel.com
+* https://www.vecteezy.com/
