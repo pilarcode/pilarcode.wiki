@@ -1,4 +1,3 @@
-## Agents
 
 - ✨From Vibe Coding to Agentic AI
     -  🔸[Integrated Development Environments (IDE)](https://github.com/pilarcode/pilarcode/blob/main/docs/IDE.md)
