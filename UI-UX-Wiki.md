@@ -1,11 +1,11 @@
-##### Figma
+### Figma
 * https://www.figma.com/
 
-##### Bootstrap studio
+### Bootstrap studio
 * https://bootstrapstudio.io/
 * https://bootstrapstudio.io/academy/
 
-##### Vue
+### Vue
 * https://vueplay.com/
 * https://studio.vueplay.com/
 
