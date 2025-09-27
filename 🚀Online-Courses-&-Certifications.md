@@ -14,3 +14,4 @@
 * [OpenCV University](https://opencv.org/university/)
 * [Active Loop Academy](https://learn.activeloop.ai/collections)
 * [Landing.ai Academy](https://landing.ai/category/academy)
+* [Apx](https://apxml.com/courses)
