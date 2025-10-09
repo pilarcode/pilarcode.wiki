@@ -1,4 +1,4 @@
-* [Google](https://ai.google.dev/gemini-api/docs/models)
+* [Google](https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions)
 * [AWS](https://aws.amazon.com/bedrock/)
 * [Anthropic](https://strandsagents.com/latest/documentation/docs/user-guide/concepts/model-providers/anthropic/) - Direct API access to Claude models
 * [LiteLLM](https://strandsagents.com/latest/documentation/docs/user-guide/concepts/model-providers/litellm/) - Unified interface for OpenAI, Mistral, and other providers
