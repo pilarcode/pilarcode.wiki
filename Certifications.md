@@ -15,3 +15,4 @@
 * [Active Loop Academy](https://learn.activeloop.ai/collections)
 * [Landing.ai Academy](https://landing.ai/category/academy)
 * [Apx](https://apxml.com/courses)
+* [The Linux Foundation](https://training.linuxfoundation.org/full-catalog/)
