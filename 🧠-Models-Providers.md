@@ -1,3 +1,5 @@
+* [Google](https://ai.google.dev/gemini-api/docs/models)
+* [AWS](https://aws.amazon.com/bedrock/)
 * [Anthropic](https://strandsagents.com/latest/documentation/docs/user-guide/concepts/model-providers/anthropic/) - Direct API access to Claude models
 * [LiteLLM](https://strandsagents.com/latest/documentation/docs/user-guide/concepts/model-providers/litellm/) - Unified interface for OpenAI, Mistral, and other providers
 * [Llama API](https://strandsagents.com/latest/documentation/docs/user-guide/concepts/model-providers/llamaapi/) - Access to Meta's Llama models
