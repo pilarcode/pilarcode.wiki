@@ -8,4 +8,5 @@
 * [Cohere community](https://strandsagents.com/latest/documentation/docs/community/model-providers/cohere/) - Use Cohere models through an OpenAI compatible interface
 * [CLOVA Studio community](https://strandsagents.com/latest/documentation/docs/community/model-providers/clova-studio/) - Korean-optimized AI models from Naver Cloud Platform
 * [FireworksAI community](https://strandsagents.com/latest/documentation/docs/community/model-providers/fireworksai/) - Use FireworksAI models through an OpenAI compatible interface
-*[Nvidia Nim](https://build.nvidia.com/models) -Deploy and scale models on your GPU infrastructure of choice with NVIDIA NIM inference microservices
+* [Nvidia Nim](https://build.nvidia.com/models) -Deploy and scale models on your GPU infrastructure of choice with NVIDIA NIM inference microservices
+* [](https://huggingface.co/docs/inference-endpoints/index) - Inference Endpoints is a managed service to deploy your AI model to production
