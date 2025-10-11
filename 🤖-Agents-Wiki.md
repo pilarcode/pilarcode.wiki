@@ -6,6 +6,7 @@
     -  🔸[Plugins or Extensions](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_assistants.md)
 
 - 🧠[Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
+- 🧠[LLM Providers](https://github.com/pilarcode/pilarcode/blob/main/docs/llms_providers.md)
 
 - 🧪[Observability and Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
 
