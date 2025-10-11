@@ -9,9 +9,10 @@
 - 🧠[LLM Providers](https://github.com/pilarcode/pilarcode/blob/main/docs/llms_providers.md)
 - 🧠[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
 
-- 🧪[Observability](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
+- 🧪Observability
     - 🔸[OpenTeletry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
-    - 🔸[Plataformas de Observabilidad]()
+    - 🔸[Tools](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
+
 - 🧪[Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
 
 - 🤖 [AI Platforms](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_platforms.md)
