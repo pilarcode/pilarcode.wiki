@@ -8,7 +8,7 @@
 - 🧠[Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
 - 🧠[LLM Providers](https://github.com/pilarcode/pilarcode/blob/main/docs/llms_providers.md)
 - 🧠[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
-- 🧪[OpenTelemetry](https://opentelemetry.io/docs/getting-started/)
+
 - 🧪[Observability](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
 - 🧪[Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
 
