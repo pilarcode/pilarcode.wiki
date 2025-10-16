@@ -20,8 +20,10 @@
     - 🔸[AgentsCore by AWS](https://github.com/pilarcode/pilarcode/blob/main/docs/aws_bedrock_agentcore.md)
     - 🔸[Agentic Visual Workflows](https://github.com/pilarcode/pilarcode/blob/main/docs/visual_workflows.md)
 
-- 🚀[AI Protocols](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_protocols.md)
+- 🤖[AI Protocols](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_protocols.md)
   -  🔸 [Mcp](https://github.com/pilarcode/pilarcode/blob/main/docs/mcp.md)
   -  🔸 [A2A](https://github.com/a2aproject/a2a-python)
 
-- 🔥 [Computer User Agents & Web Browser Agents](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_ui.md)
+- 🤖 [Computer User Agents & Web Browser Agents](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_ui.md)
+- 🤖 Agentic Design Patterns
+
