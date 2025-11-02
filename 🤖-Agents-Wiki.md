@@ -15,7 +15,7 @@
 
 - 🧪[Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
 
-- 🔒Security
+- 🔒[Security](https://github.com/pilarcode/pilarcode/blob/main/docs/security.md)
 
 - 🤖 [AI Platforms](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_platforms.md)
     - 🔸[AgentSpace by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
