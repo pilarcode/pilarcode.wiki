@@ -15,6 +15,8 @@
 
 - 🧪[Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
 
+- 🔒Security
+
 - 🤖 [AI Platforms](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_platforms.md)
     - 🔸[AgentSpace by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
     - 🔸[AgentsCore by AWS](https://github.com/pilarcode/pilarcode/blob/main/docs/aws_bedrock_agentcore.md)
