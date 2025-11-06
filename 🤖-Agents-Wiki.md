@@ -16,6 +16,10 @@
 - 🧪[Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
 
 - 🔒[Security](https://github.com/pilarcode/pilarcode/blob/main/docs/security.md)
+     - 🔸Identity Providers: [Logto](https://github.com/logto-io/logto) ,  [scalekit](https://github.com/scalekit-inc)
+     - 🔸[Oauth 2.1](https://oauth.net/2.1/)
+
+
 
 - 🤖 [AI Platforms](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_platforms.md)
     - 🔸[AgentSpace by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
