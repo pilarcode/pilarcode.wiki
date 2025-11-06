@@ -5,6 +5,7 @@
     -  🔸[Command line interfaces (CLI)](https://github.com/pilarcode/pilarcode/blob/main/docs/cli_agents.md)
     -  🔸[Plugins or Extensions](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_assistants.md)
 
+- 
 - 🧠[Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
 - 🧠[LLM Providers](https://github.com/pilarcode/pilarcode/blob/main/docs/llms_providers.md)
 - 🧠[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
@@ -16,10 +17,17 @@
 - 🧪[Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
 
 - 🔒[Security](https://github.com/pilarcode/pilarcode/blob/main/docs/security.md)
-     - 🔸Identity Providers: [Logto](https://github.com/logto-io/logto) ,  [scalekit](https://github.com/scalekit-inc)
-     - 🔸[Oauth 2.1](https://oauth.net/2.1/)
+     - 🔸 Modern Identity Providers: 
+           - [Logto](https://github.com/logto-io/logto)
+           - [Scalekit](https://github.com/scalekit-inc)
+           - [Auth0](https://auth0.com/)
+           - [workos Authkit](https://workos.com/)
+     - 🔸[Oauth 2.1](https://oauth.net/2.1/) 
+     - 🔸[MCP Auth](https://mcp-auth.dev)  Production-ready auth to your MCP server.
 
 
+ - 🤖 [MCP Frameworks]
+     - 🔸 [FastMCP](https://gofastmcp.com/getting-started/welcome)
 
 - 🤖 [AI Platforms](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_platforms.md)
     - 🔸[AgentSpace by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
