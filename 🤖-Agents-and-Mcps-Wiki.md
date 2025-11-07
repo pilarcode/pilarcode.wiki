@@ -10,7 +10,7 @@
 - 🧠[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
 - 🧠[LLM Gateways](https://llmgateway.io/)
 - 🧪Observability
-    - 🔸[OpenTeletry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
+    - 🔸[OpenTelemetry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
     - 🔸[Tools](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
 
 - 🧪[Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
