@@ -16,10 +16,9 @@
 - 🧪[Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
 
 - ⚖️ AI Governace
-
-      -[The EU Artificial Intelligence Act](https://artificialintelligenceact.eu/)
-      -[Small Businesses’ Guide to the AI Act](https://artificialintelligenceact.eu/small-businesses-guide-to-the-ai-act/)
-      -The AI Act Explorer](https://artificialintelligenceact.eu/ai-act-explorer/)
+     - 🔸[The EU Artificial Intelligence Act](https://artificialintelligenceact.eu/)
+     - 🔸[Small Businesses’ Guide to the AI Act](https://artificialintelligenceact.eu/small-businesses-guide-to-the-ai-act/)
+     - 🔸The AI Act Explorer](https://artificialintelligenceact.eu/ai-act-explorer/)
 
 - 🔒[Security](https://github.com/pilarcode/pilarcode/blob/main/docs/security.md)
      - 🔸 Modern Identity Providers: 
