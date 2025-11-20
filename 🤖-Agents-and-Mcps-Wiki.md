@@ -43,6 +43,11 @@
    - 🔸[Computer User Agents & Web Browser Agents](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_ui.md)
  
 - 🤖 [Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
+   - 🔸[GCP Agent Starter Pack](https://github.com/GoogleCloudPlatform/agent-starter-pack)
+   - 🔸[Agent Starter Pack CLI](https://googlecloudplatform.github.io/agent-starter-pack/cli/create.html)
+   - 🔸[Bedrock AgentCore Starter Toolkit](https://github.com/aws/bedrock-agentcore-starter-toolkit)
+   - 🔸[AgentCore CLI](https://aws.github.io/bedrock-agentcore-starter-toolkit/api-reference/cli.html)
+
 - 🤖 [MCP Frameworks]
      - 🔸 [FastMCP](https://gofastmcp.com/getting-started/welcome)
 
