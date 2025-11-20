@@ -5,16 +5,6 @@
     -  🔸[Command line interfaces (CLI)](https://github.com/pilarcode/pilarcode/blob/main/docs/cli_agents.md)
     -  🔸[Plugins or Extensions](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_assistants.md)
 
-- 🧠[Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
-- 🧠[LLM Providers](https://github.com/pilarcode/pilarcode/blob/main/docs/llms_providers.md)
-- 🧠[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
-
-- 🧪Observability
-    - 🔸[OpenTelemetry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
-    - 🔸[Tools](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
-
-- 🧪[Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
-
 - ⚖️ [EU AI Act](https://github.com/pilarcode/pilarcode/blob/main/docs/eu_ai_act.md)
 - ✨ AI Gateways
      - 🔸 🧠 LLM Gateways 
@@ -36,8 +26,13 @@
 
 - 🤖 [AI Platforms](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_platforms.md)
     - 🔸[AgentSpace by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
-    - 🔸[AgentsCore by AWS](https://github.com/pilarcode/pilarcode/blob/main/docs/aws_bedrock_agentcore.md)
+    - 🔸[AgentCore by AWS](https://github.com/pilarcode/pilarcode/blob/main/docs/aws_bedrock_agentcore.md)
+    - 🔸[AgentBuilder by OpenAI]()
     - 🔸[Agentic Visual Workflows](https://github.com/pilarcode/pilarcode/blob/main/docs/visual_workflows.md)
+
+- 🤖 Generative UI
+    - 🔸[CopilotKit](https://www.copilotkit.ai/generative-ui)
+
 
 - 🤖[AI Protocols](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_protocols.md)
     - 🔸Model Context Protocol (MCP) https://modelcontextprotocol.io/introduction
@@ -50,4 +45,14 @@
 
 - 🤖 [Computer User Agents & Web Browser Agents](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_ui.md)
 - 🤖 Agentic Design Patterns
+
+- 🧠[Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
+- 🧠[LLM Providers](https://github.com/pilarcode/pilarcode/blob/main/docs/llms_providers.md)
+- 🧠[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
+
+- 🧪Observability
+    - 🔸[OpenTelemetry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
+    - 🔸[Tools](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
+
+- 🧪[Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
 
