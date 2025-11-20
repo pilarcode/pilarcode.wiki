@@ -1,9 +1,14 @@
 - 🏆📓[Courses](https://github.com/pilarcode/pilarcode/blob/main/docs/courses.md)
-- ✨From Vibe Coding to Agentic AI
+- ✨Vibe Coding with Agents and MCP Servers
     -  🔸[Integrated Development Environments (IDE)](https://github.com/pilarcode/pilarcode/blob/main/docs/IDE.md)
     -  🔸[Terminal User Interface (TUI)](https://github.com/pilarcode/pilarcode/blob/main/docs/tui_frameworks.md)
     -  🔸[Command line interfaces (CLI)](https://github.com/pilarcode/pilarcode/blob/main/docs/cli.md)
     -  🔸[Plugins or Extensions](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_assistants.md)
+    -  🔸[AgentCore CLI](https://aws.github.io/bedrock-agentcore-starter-toolkit/api-reference/cli.html)
+    -  🔸[Agent Starter Pack CLI](https://googlecloudplatform.github.io/agent-starter-pack/cli/create.html)
+    -  🔸[Azure MCP Server](https://learn.microsoft.com/es-es/azure/developer/azure-mcp-server/)
+    -  🔸[AgentCore MCP server](https://aws.amazon.com/es/blogs/machine-learning/accelerate-development-with-the-amazon-bedrock-agentcore-mcpserver/)
+
 
 - ⚖️ [EU AI Act](https://github.com/pilarcode/pilarcode/blob/main/docs/eu_ai_act.md)
 - ✨ AI Gateways
@@ -44,9 +49,7 @@
  
 - 🤖 [Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
    - 🔸[GCP Agent Starter Pack](https://github.com/GoogleCloudPlatform/agent-starter-pack)
-   - 🔸[Agent Starter Pack CLI](https://googlecloudplatform.github.io/agent-starter-pack/cli/create.html)
    - 🔸[Bedrock AgentCore Starter Toolkit](https://github.com/aws/bedrock-agentcore-starter-toolkit)
-   - 🔸[AgentCore CLI](https://aws.github.io/bedrock-agentcore-starter-toolkit/api-reference/cli.html)
 
 - 🤖 [MCP Frameworks]
      - 🔸 [FastMCP](https://gofastmcp.com/getting-started/welcome)
