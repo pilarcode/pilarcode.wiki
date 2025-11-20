@@ -22,8 +22,9 @@
 
 - 🤖 [AI Platforms](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_platforms.md)
     - 🔸[AgentSpace by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
-    - 🔸[AgentCore by AWS](https://github.com/pilarcode/pilarcode/blob/main/docs/aws_bedrock_agentcore.md)
-    - 🔸[AgentBuilder by OpenAI]()
+    - 🔸[AWS Bedrock Agent Core by AWS](https://github.com/pilarcode/pilarcode/blob/main/docs/aws_bedrock_agentcore.md)
+    - 🔸[AgentBuilder by OpenAI](https://platform.openai.com/docs/guides/agent-builder)
+    - 🔸[AgentKit by OpenAI](https://platform.openai.com/docs/guides/agents/agent-builder#agentkit)
     - 🔸[Agentic Visual Workflows](https://github.com/pilarcode/pilarcode/blob/main/docs/visual_workflows.md)
 
 - 🤖 Generative UI
