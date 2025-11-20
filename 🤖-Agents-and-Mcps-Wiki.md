@@ -1,4 +1,4 @@
-- ✨[Courses](https://github.com/pilarcode/pilarcode/blob/main/docs/courses.md)
+- 🏆📓[Courses](https://github.com/pilarcode/pilarcode/blob/main/docs/courses.md)
 - ✨From Vibe Coding to Agentic AI
     -  🔸[Integrated Development Environments (IDE)](https://github.com/pilarcode/pilarcode/blob/main/docs/IDE.md)
     -  🔸[Terminal User Interface (TUI)](https://github.com/pilarcode/pilarcode/blob/main/docs/tui_frameworks.md)
@@ -8,7 +8,7 @@
 - 🧠[Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
 - 🧠[LLM Providers](https://github.com/pilarcode/pilarcode/blob/main/docs/llms_providers.md)
 - 🧠[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
-- 🧠[LLM Gateways](https://llmgateway.io/)
+
 - 🧪Observability
     - 🔸[OpenTelemetry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
     - 🔸[Tools](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
@@ -16,7 +16,11 @@
 - 🧪[Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
 
 - ⚖️ [EU AI Act](https://github.com/pilarcode/pilarcode/blob/main/docs/eu_ai_act.md)
-    
+- ✨ AI Gateways
+     - 🔸 🧠 LLM Gateways 
+     - 🔸 🛠️ MCP Gateways
+     - 🔸 🤖 Agents Gateway
+
 - 🔒[Security](https://github.com/pilarcode/pilarcode/blob/main/docs/security.md)
      - 🔸 Modern Identity Providers: 
            - [Logto](https://github.com/logto-io/logto)
