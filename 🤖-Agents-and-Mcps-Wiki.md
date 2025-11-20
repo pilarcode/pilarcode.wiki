@@ -20,10 +20,6 @@
      - 🔸[Oauth 2.1](https://oauth.net/2.1/) 
      - 🔸[MCP Auth](https://mcp-auth.dev)  Production-ready auth to your MCP server.
 
-
- - 🤖 [MCP Frameworks]
-     - 🔸 [FastMCP](https://gofastmcp.com/getting-started/welcome)
-
 - 🤖 [AI Platforms](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_platforms.md)
     - 🔸[AgentSpace by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
     - 🔸[AgentCore by AWS](https://github.com/pilarcode/pilarcode/blob/main/docs/aws_bedrock_agentcore.md)
@@ -32,7 +28,6 @@
 
 - 🤖 Generative UI
     - 🔸[CopilotKit](https://www.copilotkit.ai/generative-ui)
-
 
 - 🤖[AI Protocols](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_protocols.md)
     - 🔸Model Context Protocol (MCP) https://modelcontextprotocol.io/introduction
@@ -43,12 +38,16 @@
     - 🔸Agent Communication Protocol (ACP): https://agentcommunicationprotocol.dev/introduction/welcome
     - 🔸Agora Protocol (Agora): https://agoraprotocol.org/
 
-- 🤖 [Computer User Agents & Web Browser Agents](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_ui.md)
 - 🤖 Agentic Design Patterns
+   - 🔸[Computer User Agents & Web Browser Agents](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_ui.md)
+ 
+- 🤖 [Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
+- 🤖 [MCP Frameworks]
+     - 🔸 [FastMCP](https://gofastmcp.com/getting-started/welcome)
 
-- 🧠[Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
-- 🧠[LLM Providers](https://github.com/pilarcode/pilarcode/blob/main/docs/llms_providers.md)
-- 🧠[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
+- 🧠LLMs
+  - 🔸[LLM Providers](https://github.com/pilarcode/pilarcode/blob/main/docs/llms_providers.md)
+  - 🔸[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
 
 - 🧪Observability
     - 🔸[OpenTelemetry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
