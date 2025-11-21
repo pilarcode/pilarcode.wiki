@@ -62,5 +62,5 @@
     - 🔸[OpenTelemetry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
     - 🔸[Tools](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
 
-- 🧪[Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
+- 🧪[LLM & Agent Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
 
