@@ -58,7 +58,7 @@
   - 🔸[LLM Providers](https://github.com/pilarcode/pilarcode/blob/main/docs/llms_providers.md)
   - 🔸[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
 
-- 🧪Observability
+- 🔎Observability
     - 🔸[OpenTelemetry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
     - 🔸[Tools](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
 
