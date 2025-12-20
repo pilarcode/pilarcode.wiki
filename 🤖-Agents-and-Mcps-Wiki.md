@@ -51,8 +51,9 @@
    - 🔸[GCP Agent Starter Pack](https://github.com/GoogleCloudPlatform/agent-starter-pack)
    - 🔸[Bedrock AgentCore Starter Toolkit](https://github.com/aws/bedrock-agentcore-starter-toolkit)
 
-- 🤖 [MCP Frameworks]
+- 🤖 MCP Frameworks
      - 🔸 [FastMCP](https://gofastmcp.com/getting-started/welcome)
+     - 🔸 [Mcp framework](https://mcp-framework.com/)
 
 - 🧠LLMs
   - 🔸[LLM Providers](https://github.com/pilarcode/pilarcode/blob/main/docs/llms_providers.md)
