@@ -8,6 +8,7 @@
     -  🔸[Agent Starter Pack CLI](https://googlecloudplatform.github.io/agent-starter-pack/cli/create.html)
     -  🔸[Azure MCP Server](https://learn.microsoft.com/es-es/azure/developer/azure-mcp-server/)
     -  🔸[AgentCore MCP server](https://aws.amazon.com/es/blogs/machine-learning/accelerate-development-with-the-amazon-bedrock-agentcore-mcpserver/)
+    -  🔸[agents.md](https://agents.md/) open format for guiding coding agents
 
 
 - ⚖️ [EU AI Act](https://github.com/pilarcode/pilarcode/blob/main/docs/eu_ai_act.md)
