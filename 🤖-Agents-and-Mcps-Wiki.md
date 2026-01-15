@@ -65,4 +65,4 @@
     - 🔸[Tools](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
 
 - 🧪[LLM & Agent Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
-
+-  [Agentic AI Foundation (AAIF)](https://aaif.io/)
