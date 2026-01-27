@@ -12,7 +12,7 @@
 
 
 - ⚖️ [EU AI Act](https://github.com/pilarcode/pilarcode/blob/main/docs/eu_ai_act.md)
-- ✨ AI Gateways
+- ✨ [AI Gateways](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_gateways.md)
      - 🔸 🧠 LLM Gateways 
      - 🔸 🛠️ MCP Gateways
      - 🔸 🤖 Agents Gateway
