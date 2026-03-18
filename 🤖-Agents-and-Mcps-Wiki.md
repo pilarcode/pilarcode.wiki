@@ -60,9 +60,13 @@
   - 🔸[LLM Providers](https://github.com/pilarcode/pilarcode/blob/main/docs/llms_providers.md)
   - 🔸[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
 
+- 🧠 Context Engineering
+
 - 🔎Observability
     - 🔸[OpenTelemetry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
     - 🔸[Tools](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
 
 - 🧪[LLM & Agent Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
 -  [Agentic AI Foundation (AAIF)](https://aaif.io/)
+
+- Books
