@@ -1,4 +1,4 @@
-- 🏆📓[Courses](https://github.com/pilarcode/pilarcode/blob/main/docs/courses.md)
+
 - ✨Vibe Coding with Agents and MCP Servers
     -  🔸[Integrated Development Environments (IDE)](https://github.com/pilarcode/pilarcode/blob/main/docs/IDE.md)
     -  🔸[Terminal User Interface (TUI)](https://github.com/pilarcode/pilarcode/blob/main/docs/tui_frameworks.md)
