@@ -35,6 +35,7 @@
     - 🔸[Agentforce](https://www.salesforce.com/es/agentforce/)
     - 🔸[Microsoft Agent 365](https://www.microsoft.com/en-us/microsoft-agent-365)
     - 🔸[Arize AI](https://arize.com/) AI & Agent Engineering Platform. One place for development, observability, and evaluation.
+    - 🔸[Orkes](https://orkes.io/)Build AI Agents and Workflows Scale With Confidence
 
 
 
