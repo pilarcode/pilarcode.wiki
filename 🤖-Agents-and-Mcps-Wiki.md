@@ -67,7 +67,7 @@
 
 - 🧠 Context Engineering
 - 🧠 Memory Engineering
-    - [graphiti](https://github.com/getzep/graphiti)
+    - [graphiti](https://github.com/getzep/graphiti) Graphiti is a framework for building and querying temporal context graphs for AI agent
     - [mem0](https://mem0.ai/)  memory management framework for AI agents that enables persistent, contextual memory across interactions. Plus  compatible with OpenClaw. Hermes Agent, Claude, Claude Code, Cursor, Windsurf, VS Code, OpenCode via mcp client.
 
 - 🔎Observability
