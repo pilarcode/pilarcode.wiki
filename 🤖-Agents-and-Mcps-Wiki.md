@@ -66,6 +66,7 @@
   - 🔸[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
 
 - 🧠 Context Engineering
+
 - 🧠 Memory Engineering
     - [graphiti](https://github.com/getzep/graphiti) Graphiti is a framework for building and querying temporal context graphs for AI agent
     - [mem0](https://mem0.ai/)  memory management framework for AI agents that enables persistent, contextual memory across interactions. Plus  compatible with OpenClaw. Hermes Agent, Claude, Claude Code, Cursor, Windsurf, VS Code, OpenCode via mcp client.
@@ -73,6 +74,7 @@
     - [memsearch](https://github.com/zilliztech/memsearch)A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex), backed by Markdown and Milvus.
     - [memento-mcp](https://github.com/gannonh/memento-mcp) About
 Memento MCP: A Knowledge Graph Memory System for LLMs
+    - [cognee](https://www.cognee.ai/)
 
 - 🔎Observability
     - 🔸[OpenTelemetry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
