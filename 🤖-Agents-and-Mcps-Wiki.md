@@ -32,6 +32,8 @@
     - 🔸[AgentBuilder by OpenAI](https://platform.openai.com/docs/guides/agent-builder)
     - 🔸[AgentKit by OpenAI](https://platform.openai.com/docs/guides/agents/agent-builder#agentkit)
     - 🔸[Agentic Visual Workflows](https://github.com/pilarcode/pilarcode/blob/main/docs/visual_workflows.md)
+    - 🔸[Agentforce](https://www.salesforce.com/es/agentforce/)
+    - 🔸[Microsoft Agent 365](https://www.microsoft.com/en-us/microsoft-agent-365)
 
 - 🤖 Generative UI
     - 🔸[CopilotKit](https://www.copilotkit.ai/generative-ui)
