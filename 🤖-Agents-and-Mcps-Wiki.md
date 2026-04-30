@@ -26,7 +26,7 @@
      - 🔸[Oauth 2.1](https://oauth.net/2.1/) 
      - 🔸[MCP Auth](https://mcp-auth.dev)  Production-ready auth to your MCP server.
 
-- 🤖 AI Platforms
+- 🤖 Agent AI Platforms
     - 🔸[Google Agent Space](https://cloud.google.com/products/agentspace?hl=es) 
     - 🔸[AWS Bedrock Agent Core by AWS](https://aws.amazon.com/bedrock/agentcore/)
     - 🔸[AgentBuilder by OpenAI](https://platform.openai.com/docs/guides/agent-builder)
@@ -34,6 +34,9 @@
     - 🔸[Agentic Visual Workflows](https://github.com/pilarcode/pilarcode/blob/main/docs/visual_workflows.md)
     - 🔸[Agentforce](https://www.salesforce.com/es/agentforce/)
     - 🔸[Microsoft Agent 365](https://www.microsoft.com/en-us/microsoft-agent-365)
+    - 🔸[Arize AI](https://arize.com/) AI & Agent Engineering Platform. One place for development, observability, and evaluation.
+
+
 
 - 🤖 Generative UI
     - 🔸[CopilotKit](https://www.copilotkit.ai/generative-ui)
