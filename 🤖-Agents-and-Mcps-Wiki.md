@@ -39,9 +39,11 @@
 
 
 - 🤖 Generative UI
-    - 🔸[CopilotKit](https://www.copilotkit.ai/generative-ui)
-    - 🔸[LibreChat](https://github.com/danny-avila/LibreChat)
-    - 🔸[Open Web UI](https://github.com/open-webui/open-webui)
+    - 🔸[CopilotKit](https://www.copilotkit.ai/generative-ui) Generative UI refers to any user interface that is partially or fully produced by an AI agent, rather than authored exclusively by human designers and developers. Instead of the UI being hand-crafted in advance, the agent plays a role in determining what appears on the screen, how information is structured, and in some cases even how the layout is composed.
+
+- 🤖 UI
+    - 🔸[LibreChat](https://github.com/danny-avila/LibreChat)  UI & Experience inspired by ChatGPT with enhanced design and features
+    - 🔸[Open Web UI](https://github.com/open-webui/open-webui) User-friendly AI Interface 
     - 🔸[onyx](https://github.com/onyx-dot-app/onyx)  AI Chat with advanced features that works with every LLM
 
 - 🤖[AI Protocols](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_protocols.md)
