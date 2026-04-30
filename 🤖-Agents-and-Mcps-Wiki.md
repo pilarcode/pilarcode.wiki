@@ -26,9 +26,9 @@
      - 🔸[Oauth 2.1](https://oauth.net/2.1/) 
      - 🔸[MCP Auth](https://mcp-auth.dev)  Production-ready auth to your MCP server.
 
-- 🤖 [AI Platforms](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_platforms.md)
-    - 🔸[AgentSpace by Google](https://github.com/pilarcode/pilarcode/blob/main/docs/agentspace.md)
-    - 🔸[AWS Bedrock Agent Core by AWS](https://github.com/pilarcode/pilarcode/blob/main/docs/aws_bedrock_agentcore.md)
+- 🤖 AI Platforms
+    - 🔸[Google Agent Space](https://cloud.google.com/products/agentspace?hl=es) 
+    - 🔸[AWS Bedrock Agent Core by AWS](https://aws.amazon.com/bedrock/agentcore/)
     - 🔸[AgentBuilder by OpenAI](https://platform.openai.com/docs/guides/agent-builder)
     - 🔸[AgentKit by OpenAI](https://platform.openai.com/docs/guides/agents/agent-builder#agentkit)
     - 🔸[Agentic Visual Workflows](https://github.com/pilarcode/pilarcode/blob/main/docs/visual_workflows.md)
