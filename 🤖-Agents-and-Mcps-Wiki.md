@@ -61,6 +61,8 @@
   - 🔸[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
 
 - 🧠 Context Engineering
+- 🧠 Memory Engineering
+    - [graphiti](https://github.com/getzep/graphiti)
 
 - 🔎Observability
     - 🔸[OpenTelemetry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
