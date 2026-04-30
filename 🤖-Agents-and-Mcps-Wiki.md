@@ -71,6 +71,8 @@
     - [mem0](https://mem0.ai/)  memory management framework for AI agents that enables persistent, contextual memory across interactions. Plus  compatible with OpenClaw. Hermes Agent, Claude, Claude Code, Cursor, Windsurf, VS Code, OpenCode via mcp client.
     - [mempalace](https://github.com/MemPalace/mempalace) MemPalace stores your conversation history as verbatim text and retrieves it with semantic search. The index is structured — people and projects become wings, topics become rooms, and original content lives in drawers — so searches can be scoped rather than run against a flat corpus.
     - [memsearch](https://github.com/zilliztech/memsearch)A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex), backed by Markdown and Milvus.
+    - [memento-mcp](https://github.com/gannonh/memento-mcp) About
+Memento MCP: A Knowledge Graph Memory System for LLMs
 
 - 🔎Observability
     - 🔸[OpenTelemetry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
