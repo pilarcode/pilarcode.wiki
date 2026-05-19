@@ -83,6 +83,7 @@
   - 🔸[LightRAG](https://github.com/HKUDS/LightRAG)
   - 🔸[RAG-Anything](https://github.com/HKUDS/RAG-Anything)
   - 🔸[OmniRAG](https://github.com/AzureCosmosDB/CosmosAIGraph)
+  - 🔸[PageIndex](https://github.com/VectifyAI/PageIndex) Document Index for Vectorless, Reasoning-based RAG
      
 - ###  GraphRAG
   - 🔸[GraphRAG with a Knowledge Graph](https://graphrag.com/)
