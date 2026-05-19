@@ -1,5 +1,5 @@
 
-- ## # ✨Vibe Coding with Agents and MCP Servers
+- ## ✨Vibe Coding with Agents and MCP Servers
     -  🔸[Integrated Development Environments (IDE)](https://github.com/pilarcode/pilarcode/blob/main/docs/IDE.md)
     -  🔸[Terminal User Interface (TUI)](https://github.com/pilarcode/pilarcode/blob/main/docs/tui_frameworks.md)
     -  🔸[Command line interfaces (CLI)](https://github.com/pilarcode/pilarcode/blob/main/docs/cli.md)
@@ -11,7 +11,7 @@
     -  🔸[agents.md](https://agents.md/) open format for guiding coding agents
 
 
-- ##⚖️ [EU AI Act](https://github.com/pilarcode/pilarcode/blob/main/docs/eu_ai_act.md)
+- ## ⚖️ [EU AI Act](https://github.com/pilarcode/pilarcode/blob/main/docs/eu_ai_act.md)
 - ## ✨ [AI Gateways](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_gateways.md)
      - 🔸 🧠 LLM Gateways 
      - 🔸 🛠️ MCP Gateways
@@ -75,26 +75,30 @@
   - 🔸[Realtime Models & Multimodal Models](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_multimodal_realtime_models.md)
 
 - ## 🧠 RAGs
-      - [easyrag](https://www.easyrag.xyz/)
-      - [LightRAG](https://github.com/HKUDS/LightRAG)
-      - [RAG-Anything](https://github.com/HKUDS/RAG-Anything)
+  - 🔸[easyrag](https://www.easyrag.xyz/)
+  - 🔸[LightRAG](https://github.com/HKUDS/LightRAG)
+  - 🔸[RAG-Anything](https://github.com/HKUDS/RAG-Anything)
      
 - ## 🧠  GraphRAG
-       - [GraphRAG with a Knowledge Graph](https://graphrag.com/)
-       - [GraphGeeks is a global community](https://www.graphgeeks.org/)
+  - 🔸[GraphRAG with a Knowledge Graph](https://graphrag.com/)
+  - 🔸[GraphGeeks is a global community](https://www.graphgeeks.org/)
+  - 🔸[memgraph](https://memgraph.com/)
+  - 🔸[arango](https://arango.ai/)
+  - 🔸[falkordb](https://www.falkordb.com/)
+  - 🔸[neo4j](https://neo4j.com/)
 
 - ## 🧠 Context Engineering
-     - [NODES AI 2026](https://neo4j.com/nodes-ai/)
-     - [Neo4j - context-graph ](https://github.com/neo4j-labs/create-context-graph) 
-
+  - 🔸[NODES AI 2026](https://neo4j.com/nodes-ai/)
+  - 🔸[Neo4j - context-graph ](https://github.com/neo4j-labs/create-context-graph) 
 - ## 🧠 Memory Engineering
-    - [graphiti](https://github.com/getzep/graphiti) Graphiti is a framework for building and querying temporal context graphs for AI agent
-    - [mem0](https://mem0.ai/)  memory management framework for AI agents that enables persistent, contextual memory across interactions. Plus  compatible with OpenClaw. Hermes Agent, Claude, Claude Code, Cursor, Windsurf, VS Code, OpenCode via mcp client.
-    - [mempalace](https://github.com/MemPalace/mempalace) MemPalace stores your conversation history as verbatim text and retrieves it with semantic search. The index is structured — people and projects become wings, topics become rooms, and original content lives in drawers — so searches can be scoped rather than run against a flat corpus.
-    - [memsearch](https://github.com/zilliztech/memsearch)A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex), backed by Markdown and Milvus.
-    - [memento-mcp](https://github.com/gannonh/memento-mcp) About
+   - 🔸[graphiti](https://github.com/getzep/graphiti) Graphiti is a framework for building and querying temporal context graphs for AI agent
+   - 🔸[mem0](https://mem0.ai/)  memory management framework for AI agents that enables persistent, contextual memory across interactions. Plus  compatible with OpenClaw. Hermes Agent, Claude, Claude Code, Cursor, Windsurf, VS Code, OpenCode via mcp client.
+    - 🔸[mempalace](https://github.com/MemPalace/mempalace) MemPalace stores your conversation history as verbatim text and retrieves it with semantic search. The index is structured — people and projects become wings, topics become rooms, and original content lives in drawers — so searches can be scoped rather than run against a flat corpus.
+    - 🔸[memsearch](https://github.com/zilliztech/memsearch)A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex), backed by Markdown and Milvus.
+    - 🔸[memento-mcp](https://github.com/gannonh/memento-mcp) About
 Memento MCP: A Knowledge Graph Memory System for LLMs
-    - [cognee](https://www.cognee.ai/)
+    - 🔸[cognee](https://www.cognee.ai/)
+    - 🔸[memgraph](https://memgraph.com/)
 
 - ## 🔎Observability
     - 🔸[OpenTelemetry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
