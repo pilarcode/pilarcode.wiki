@@ -79,18 +79,23 @@
   - 🔸[easyrag](https://www.easyrag.xyz/)
   - 🔸[LightRAG](https://github.com/HKUDS/LightRAG)
   - 🔸[RAG-Anything](https://github.com/HKUDS/RAG-Anything)
+  - 🔸[OmniRAG](https://github.com/AzureCosmosDB/CosmosAIGraph)
      
-- ## 🧠  GraphRAG
+- ###  GraphRAG
   - 🔸[GraphRAG with a Knowledge Graph](https://graphrag.com/)
   - 🔸[GraphGeeks is a global community](https://www.graphgeeks.org/)
   - 🔸[memgraph](https://memgraph.com/)
   - 🔸[arango](https://arango.ai/)
   - 🔸[falkordb](https://www.falkordb.com/)
   - 🔸[neo4j](https://neo4j.com/)
+- ###  ContextRAG
+  - 🔸[contextgraph](https://www.contextgraph.tech/learn/open-source-context-graph-tools)
+  - 🔸[Neo4j - context-graph ](https://github.com/neo4j-labs/create-context-graph) 
+  - 🔸[Puppygraph  - context-graph](https://www.puppygraph.com/)
+ 
 
 - ## 🧠 Context Engineering
   - 🔸[NODES AI 2026](https://neo4j.com/nodes-ai/)
-  - 🔸[Neo4j - context-graph ](https://github.com/neo4j-labs/create-context-graph) 
   - 🔸[context-engineering-studio](https://atlan.com/context-engineering-studio/) Context Engineering Studio reads your existing data graph to auto-generate a semantic layer you can build on.
 
 - ## 🧠 Memory Engineering
