@@ -91,6 +91,8 @@
 - ## 🧠 Context Engineering
   - 🔸[NODES AI 2026](https://neo4j.com/nodes-ai/)
   - 🔸[Neo4j - context-graph ](https://github.com/neo4j-labs/create-context-graph) 
+  - 🔸[context-engineering-studio](https://atlan.com/context-engineering-studio/) Context Engineering Studio reads your existing data graph to auto-generate a semantic layer you can build on.
+
 - ## 🧠 Memory Engineering
    - 🔸[graphiti](https://github.com/getzep/graphiti) Graphiti is a framework for building and querying temporal context graphs for AI agent
    - 🔸[mem0](https://mem0.ai/)  memory management framework for AI agents that enables persistent, contextual memory across interactions. Plus  compatible with OpenClaw. Hermes Agent, Claude, Claude Code, Cursor, Windsurf, VS Code, OpenCode via mcp client.
