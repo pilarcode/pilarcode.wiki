@@ -38,9 +38,10 @@
     - 🔸[Orkes](https://orkes.io/)Build AI Agents and Workflows Scale With Confidence
 
 - ##  🤖  Agent runtime platform
-     - [trustgraph](https://trustgraph.ai/)
-     - [litellm-agent-platform](https://github.com/BerriAI/litellm-agent-platform)
+     - [trustgraph](https://trustgraph.ai/) The agent runtime platform powered by context graphs
+     - [litellm-agent-platform](https://github.com/BerriAI/litellm-agent-platform)Self-hosted platform for running coding agents (Claude Code, Codex, Hermes) in isolated sandboxes with vault proxy.
      - [codesandbox](https://codesandbox.io/)Programmatically spin up sandboxes quickly and securely to run untrusted code at scale.
+     - [coder](https://coder.com/) Secure environments where devs and agents work in parallel.
 
 - ##  🤖 Generative UI
     - 🔸[CopilotKit](https://www.copilotkit.ai/generative-ui) Generative UI refers to any user interface that is partially or fully produced by an AI agent, rather than authored exclusively by human designers and developers. Instead of the UI being hand-crafted in advance, the agent plays a role in determining what appears on the screen, how information is structured, and in some cases even how the layout is composed.
