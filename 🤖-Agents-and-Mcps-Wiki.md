@@ -36,6 +36,9 @@
     - 🔸[Microsoft Agent 365](https://www.microsoft.com/en-us/microsoft-agent-365)
     - 🔸[Arize AI](https://arize.com/) AI & Agent Engineering Platform. One place for development, observability, and evaluation.
     - 🔸[Orkes](https://orkes.io/)Build AI Agents and Workflows Scale With Confidence
+    - 🔸[together](https://www.together.ai/)
+    - 🔸[litellm-agent-platform](https://github.com/BerriAI/litellm-agent-platform)
+    - 🔸[neo4j - Aura](https://neo4j.com/product/aura-agent/)
 
 - ##  🤖  Agent runtime platform
      - [trustgraph](https://trustgraph.ai/) The agent runtime platform powered by context graphs
