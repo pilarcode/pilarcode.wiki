@@ -1,31 +1,4 @@
 
-- ## ✨Vibe Coding with Agents and MCP Servers
-    -  🔸[Integrated Development Environments (IDE)](https://github.com/pilarcode/pilarcode/blob/main/docs/IDE.md)
-    -  🔸[Terminal User Interface (TUI)](https://github.com/pilarcode/pilarcode/blob/main/docs/tui_frameworks.md)
-    -  🔸[Command line interfaces (CLI)](https://github.com/pilarcode/pilarcode/blob/main/docs/cli.md)
-    -  🔸[Plugins or Extensions](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_assistants.md)
-    -  🔸[AgentCore CLI](https://aws.github.io/bedrock-agentcore-starter-toolkit/api-reference/cli.html)
-    -  🔸[Agent Starter Pack CLI](https://googlecloudplatform.github.io/agent-starter-pack/cli/create.html)
-    -  🔸[Azure MCP Server](https://learn.microsoft.com/es-es/azure/developer/azure-mcp-server/)
-    -  🔸[AgentCore MCP server](https://aws.amazon.com/es/blogs/machine-learning/accelerate-development-with-the-amazon-bedrock-agentcore-mcpserver/)
-    -  🔸[agents.md](https://agents.md/) open format for guiding coding agents
-
-
-- ## ⚖️ [EU AI Act](https://github.com/pilarcode/pilarcode/blob/main/docs/eu_ai_act.md)
-- ## ✨ [AI Gateways](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_gateways.md)
-     - 🔸 🧠 LLM Gateways 
-     - 🔸 🛠️ MCP Gateways
-     - 🔸 🤖 Agents Gateway
-
-- ## 🔒[Security](https://github.com/pilarcode/pilarcode/blob/main/docs/security.md)
-     - 🔸 Modern Identity Providers: 
-           - [Logto](https://github.com/logto-io/logto)
-           - [Scalekit](https://github.com/scalekit-inc)
-           - [Auth0](https://auth0.com/)
-           - [workos Authkit](https://workos.com/)
-     - 🔸[Oauth 2.1](https://oauth.net/2.1/) 
-     - 🔸[MCP Auth](https://mcp-auth.dev)  Production-ready auth to your MCP server.
-
 - ## 🤖 Agent AI Platforms
     - 🔸[Google Agent Space](https://cloud.google.com/products/agentspace?hl=es) 
     - 🔸[AWS Bedrock Agent Core by AWS](https://aws.amazon.com/bedrock/agentcore/)
@@ -45,6 +18,33 @@
      - [litellm-agent-platform](https://github.com/BerriAI/litellm-agent-platform)Self-hosted platform for running coding agents (Claude Code, Codex, Hermes) in isolated sandboxes with vault proxy.
      - [codesandbox](https://codesandbox.io/)Programmatically spin up sandboxes quickly and securely to run untrusted code at scale.
      - [coder](https://coder.com/) Secure environments where devs and agents work in parallel.
+
+- ## ✨Vibe Coding with Agents and MCP Servers
+    -  🔸[Integrated Development Environments (IDE)](https://github.com/pilarcode/pilarcode/blob/main/docs/IDE.md)
+    -  🔸[Terminal User Interface (TUI)](https://github.com/pilarcode/pilarcode/blob/main/docs/tui_frameworks.md)
+    -  🔸[Command line interfaces (CLI)](https://github.com/pilarcode/pilarcode/blob/main/docs/cli.md)
+    -  🔸[Plugins or Extensions](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_assistants.md)
+    -  🔸[AgentCore CLI](https://aws.github.io/bedrock-agentcore-starter-toolkit/api-reference/cli.html)
+    -  🔸[Agent Starter Pack CLI](https://googlecloudplatform.github.io/agent-starter-pack/cli/create.html)
+    -  🔸[Azure MCP Server](https://learn.microsoft.com/es-es/azure/developer/azure-mcp-server/)
+    -  🔸[AgentCore MCP server](https://aws.amazon.com/es/blogs/machine-learning/accelerate-development-with-the-amazon-bedrock-agentcore-mcpserver/)
+    -  🔸[agents.md](https://agents.md/) open format for guiding coding agents
+
+
+
+- ## ✨ [AI Gateways](https://github.com/pilarcode/pilarcode/blob/main/docs/ai_gateways.md)
+     - 🔸 🧠 LLM Gateways 
+     - 🔸 🛠️ MCP Gateways
+     - 🔸 🤖 Agents Gateway
+
+- ## 🔒[Security](https://github.com/pilarcode/pilarcode/blob/main/docs/security.md)
+     - 🔸 Modern Identity Providers: 
+           - [Logto](https://github.com/logto-io/logto)
+           - [Scalekit](https://github.com/scalekit-inc)
+           - [Auth0](https://auth0.com/)
+           - [workos Authkit](https://workos.com/)
+     - 🔸[Oauth 2.1](https://oauth.net/2.1/) 
+     - 🔸[MCP Auth](https://mcp-auth.dev)  Production-ready auth to your MCP server.
 
 - ##  🤖 Generative UI
     - 🔸[CopilotKit](https://www.copilotkit.ai/generative-ui) Generative UI refers to any user interface that is partially or fully produced by an AI agent, rather than authored exclusively by human designers and developers. Instead of the UI being hand-crafted in advance, the agent plays a role in determining what appears on the screen, how information is structured, and in some cases even how the layout is composed.
@@ -117,6 +117,6 @@ Memento MCP: A Knowledge Graph Memory System for LLMs
     - 🔸[Tools](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
 
 - ## 🧪[LLM & Agent Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
--  [Agentic AI Foundation (AAIF)](https://aaif.io/)
-
+- ## ⚖️[Agentic AI Foundation (AAIF)](https://aaif.io/)
+- ## ⚖️ [EU AI Act](https://github.com/pilarcode/pilarcode/blob/main/docs/eu_ai_act.md)
 
