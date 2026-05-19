@@ -118,7 +118,10 @@ Memento MCP: A Knowledge Graph Memory System for LLMs
     - 🔸[OpenTelemetry](https://github.com/pilarcode/pilarcode/blob/main/docs/open_telemetry.md)
     - 🔸[Tools](https://github.com/pilarcode/pilarcode/blob/main/docs/observability.md)
 
+
 - ## 🧪[LLM & Agent Evals](https://github.com/pilarcode/pilarcode/blob/main/docs/evals.md)
-- ## ⚖️[Agentic AI Foundation (AAIF)](https://aaif.io/)
-- ## ⚖️ [EU AI Act](https://github.com/pilarcode/pilarcode/blob/main/docs/eu_ai_act.md)
+
+- ## ⚖️ Governance 
+  - ## [Agentic AI Foundation (AAIF)](https://aaif.io/)
+  - ## [EU AI Act](https://github.com/pilarcode/pilarcode/blob/main/docs/eu_ai_act.md)
 
