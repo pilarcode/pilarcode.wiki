@@ -71,7 +71,9 @@
 - ## 🤖 [Agents frameworks](https://github.com/pilarcode/pilarcode/blob/main/docs/agent_frameworks.md)
    - 🔸[GCP Agent Starter Pack](https://github.com/GoogleCloudPlatform/agent-starter-pack)
    - 🔸[Bedrock AgentCore Starter Toolkit](https://github.com/aws/bedrock-agentcore-starter-toolkit)
-
+   - 🔸 LangGraph https://github.com/langchain-ai/langgraph
+   - 🔸 PydanticAI  https://ai.pydantic.dev/
+  
 - ## 🤖 MCP Frameworks
      - 🔸 [FastMCP](https://gofastmcp.com/getting-started/welcome)
      - 🔸 [Mcp framework](https://mcp-framework.com/)
